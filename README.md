@@ -1,4 +1,4 @@
-# python-bulk-email-verifier
+# ygw
 Web-based service for Email address verification based on Python+Flask
 # UI example
 This is how initial upload to the tool looks like
@@ -12,11 +12,11 @@ sudo apt-get update && sudo apt-get install git
 ```
 After that run
 ```
-git clone https://github.com/danbok/python-bulk-email-verifier/
+git clone https://github.com/danbok/ygw/
 ```
 and 
 ```
-cd python-bulk-email-verifier
+cd ygw
 sh install.sh
 ```
 To start the tool, run
