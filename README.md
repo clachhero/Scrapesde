@@ -1,4 +1,4 @@
-# Exome
+# Scrapesde
 Web-based service for Email address verification based on Python+Flask
 # UI example
 This is how initial upload to the tool looks like
